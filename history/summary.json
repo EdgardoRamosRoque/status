@@ -399,17 +399,17 @@
     "url": "https://www.repositorio.una.ac.cr/",
     "icon": "https://icons.duckduckgo.com/ip3/www.repositorio.una.ac.cr.ico",
     "slug": "portal-repositorio",
-    "status": "down",
-    "uptime": "98.59%",
-    "uptimeDay": "92.03%",
-    "uptimeWeek": "93.74%",
-    "uptimeMonth": "96.29%",
-    "uptimeYear": "93.34%",
+    "status": "up",
+    "uptime": "98.57%",
+    "uptimeDay": "56.80%",
+    "uptimeWeek": "93.76%",
+    "uptimeMonth": "95.13%",
+    "uptimeYear": "93.25%",
     "time": 3654,
-    "timeDay": 0,
-    "timeWeek": 742,
-    "timeMonth": 2198,
-    "timeYear": 4059,
+    "timeDay": 1089,
+    "timeWeek": 786,
+    "timeMonth": 2163,
+    "timeYear": 4054,
     "dailyMinutesDown": {
       "2026-04-01": 696,
       "2026-03-31": 602,
@@ -485,7 +485,7 @@
       "2026-11-10": 905,
       "2026-12-01": 28,
       "2026-12-02": 576,
-      "2026-12-09": 115
+      "2026-12-09": 622
     }
   },
   {
@@ -503,7 +503,7 @@
     "timeDay": 362,
     "timeWeek": 551,
     "timeMonth": 586,
-    "timeYear": 3286,
+    "timeYear": 3305,
     "dailyMinutesDown": {
       "2026-01-26": 84,
       "2026-01-27": 87,
@@ -721,7 +721,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.aulavirtual.una.ac.cr.ico",
     "slug": "aula-virtual-institucional",
     "status": "down",
-    "uptime": "65.76%",
+    "uptime": "65.75%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -732,7 +732,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 565,
+      "2026-12-09": 1074,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -1568,11 +1568,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.cidea.una.ac.cr.ico",
     "slug": "portal-cidea",
     "status": "down",
-    "uptime": "99.56%",
-    "uptimeDay": "78.22%",
-    "uptimeWeek": "96.89%",
-    "uptimeMonth": "99.28%",
-    "uptimeYear": "99.03%",
+    "uptime": "99.54%",
+    "uptimeDay": "42.88%",
+    "uptimeWeek": "91.84%",
+    "uptimeMonth": "98.12%",
+    "uptimeYear": "98.93%",
     "time": 873,
     "timeDay": 0,
     "timeWeek": 715,
@@ -1599,7 +1599,7 @@
       "2026-10-27": 45,
       "2026-10-26": 140,
       "2026-11-01": 244,
-      "2026-12-09": 314
+      "2026-12-09": 822
     }
   }
 ]
